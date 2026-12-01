@@ -4,12 +4,14 @@
 
 ### a. User Story 1: Quick Session Onboarding
 
+- **Status:** Completed
 - **User Story:** As a casual logic player, I want to start a restoration puzzle directly from the home screen so that I can play immediately during short breaks.
 - **Acceptance Criteria:**
   1. Clicking "Start Restoration" on the menu opens the game canvas without mandatory tutorial popups.
 
 ### b. User Story 2: Chemical Solvent Selection
 
+- **Status:** Completed
 - **User Story:** As a methodical restorer, I want to mix solvent ratios based on clue notes so that I can deduce the correct cleaning recipe without timer pressure.
 - **Acceptance Criteria:**
   1. Selecting chemical components dynamically updates the active solvent recipe indicator.
@@ -17,6 +19,7 @@
 
 ### c. User Story 3: Layer Swabbing & Grime Cleaning
 
+- **Status:** Completed
 - **User Story:** As a cozy gamer, I want visual feedback while swabbing the canvas so that I can safely clear surface dirt layers.
 - **Acceptance Criteria:**
   1. Swabbing valid areas reduces dirt layer opacity to reveal underlying paint layers.
@@ -24,12 +27,14 @@
 
 ### d. User Story 4: Finished Artwork Export
 
+- **Status:** Completed
 - **User Story:** As an art lover, I want to download my completed restored painting so that I can save my finished artwork locally.
 - **Acceptance Criteria:**
   1. Completing a restoration activates a "Download PNG" button that triggers a direct browser image download via `canvas.toDataURL()`.
 
 ### e. User Story 5: Private Gallery Dashboard
 
+- **Status:** Completed
 - **User Story:** As a completionist tracking personal progress, I want to view my past restorations in a personal dashboard so that I can review my collection over time.
 - **Acceptance Criteria:**
   1. Navigating to `/dashboard` renders a visual grid of saved restored artwork thumbnails and completion dates.
