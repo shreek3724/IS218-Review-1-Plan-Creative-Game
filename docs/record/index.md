@@ -10,6 +10,10 @@
 - [Game development repository](https://github.com/shreek3724/IS218CreativeGameSlice2)
 - [Play Art Conservator](https://shreek3724.github.io/IS218CreativeGameSlice2/)
 
+### Integrated game peer feedback
+
+Peer feedback prompted moving the tutorial close button to the top right, making the layer objective and color-changing integrity bar more visible, moving Apply Solvent above the tools and enabling double-click application, and adding a layer skip that costs 20 integrity points and is counted in Restoration History. ([#7](https://github.com/shreek3724/IS218IntegratedGame/issues/7), [#9](https://github.com/shreek3724/IS218IntegratedGame/issues/9))
+
 ### Game development issues
 
 - [Step 1 - Issue #1](https://github.com/shreek3724/IS218CreativeGameSlice2/issues/1)
